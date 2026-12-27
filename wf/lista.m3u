@@ -90,26 +90,26 @@ https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/h9urpo
 #KODIPROP:inputstream.adaptive.license_key={"e853333da2c9196ea11374634231bc45":"de2e2dbe818d78dfad07d6cd9a4c63d4"}
 https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/jkcljgqbx8/out/v1/63bfa701559340f3a2a2cb1fccd24807/cenc.mpd
 
-#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://static3.go3.tv/file/go3/resources/logos/OM.png", GO3 Sport
+#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://programma-peredach.com/img/ch/200/go3-sport-1.webp", GO3 Sport 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"d61dd42538485231a29c656720dda04b":"d9657dd12e5fb59722aaf6adaf4c157a","9c8bc0cd6b255ad18b921387cf875f21":"64fb3b05953c7005d1e16e53bb54a0ae","a4ca788259405bd68cff11f6ea1ce8e4":"a236125571a004d4c073e16895c21f71"}
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/212_HTTP/__op/dash-widevine/__f/manifest.mpd
 
-#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://i.ibb.co/vZ3pSq8/go3sport2.png", GO3 Sport 2
+#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://programma-peredach.com/img/ch/200/go3-sport-2.webp", GO3 Sport 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"76e9be4fab3e5816bce280f6ca3f73d5":"344103b77cc9bcb1b4b5461b3071639c","7026b3c03cb15e7c90bb5d98d2918eea":"66c6f85f004fb9936ed20733e5eae60c","f7839d964c5356be9acc7491cc721860":"f84a6ee22df39731fdaa7b9e5c676dd1"}
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/153_HTTP/__op/dash-widevine/__f/manifest.mpd
 
-#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://i.ibb.co/vZ3pSq8/go3sport2.png", GO3 Sport 3
+#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://programma-peredach.com/img/ch/200/go3-sport-3.webp", GO3 Sport 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"757befd1199455e6ae24feff9b9b9477":"3a3f0db50fc4a4d87ae3788595219c03","34335d157d24530fa14b83c585a06257":"0a6ffd237e4ba6dc12c679aa3a36b675","aca0097e8ed3547785a29828f72fe713":"1f62d3b9bf2937cb180bf69475580544"}
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/166_HTTP/__op/dash-widevine/__f/manifest.mpd
 
-#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://i.ibb.co/JQXQfyq/go3sportopen.png", GO3 Sport OPEN
+#EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://programma-peredach.com/img/ch/200/go3-sport-open.webp", GO3 Sport OPEN
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"a55253dc8ada542f9908892a16165207":"b3271fd768a7650aa651d4a47e353c4f","f6062d0e8cf65e97a567e7395cb0d5d9":"0864c690f302f8ad17a3358d842b0acf","318d2477980651e0aed4ad175955eae9":"c238b596496635e74041b7b7730ad95b"}
