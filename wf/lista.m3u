@@ -247,6 +247,36 @@ https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$524/index.mpd/Manifest.mpd?start=LIVE
 #KODIPROP:inputstream.adaptive.license_key={"d931d671884145dfb392be0cade5088c":"beee3956b769c39f00fa3ce84a2efaba"}
 https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$525/index.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_AVC_FULLHD
 
+#EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="Arena Sport 1 SK" tvg-logo="https://i.ibb.co/h2bcqhS/arenasp1sk.png", Arena Sport 1 SK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://webtv.sk/tv/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+https://dash.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash2.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash3.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash4.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash.antik.sk/stream/hisi_arena_sport1/playlist_cenc.mpd
+https://dash2.antik.sk/stream/hisi_arena_sport1/playlist_cenc.mpd
+https://dash3.antik.sk/stream/hisi_arena_sport1/playlist_cenc.mpd
+https://dash4.antik.sk/stream/hisi_arena_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="Arena Sport 2 SK" tvg-logo="https://i.ibb.co/v4pkr0Z/arenasp2sk.png", Arena Sport 2 SK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://webtv.sk/tv/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+https://dash2.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+https://dash3.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+https://dash4.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+https://dash.antik.sk/stream/hisi_as2/playlist_cenc.mpd
+https://dash2.antik.sk/stream/hisi_as2/playlist_cenc.mpd
+https://dash3.antik.sk/stream/hisi_as2/playlist_cenc.mpd
+https://dash4.antik.sk/stream/hisi_as2/playlist_cenc.mpd
+
 #EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="NovaSport1.cz" tvg-logo="https://cmesk-ott-images-svod.ssl.cdn.cra.cz/e4fe336a-7d86-440b-bd59-f0741a9774cc", Nova Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
