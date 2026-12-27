@@ -247,6 +247,24 @@ https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$524/index.mpd/Manifest.mpd?start=LIVE
 #KODIPROP:inputstream.adaptive.license_key={"d931d671884145dfb392be0cade5088c":"beee3956b769c39f00fa3ce84a2efaba"}
 https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$525/index.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_AVC_FULLHD
 
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.tvpolsat.info/wp-content/uploads/2023/03/ct-sport-logo.png", ČT Sport
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_ct_sport/playlist_cbcs.mpd
+
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.tvpolsat.info/wp-content/uploads/2021/12/eurosport1-logo.png", Eurosport 1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_eurosport1/playlist_cbcs.mpd
+
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.tvpolsat.info/wp-content/uploads/2021/12/eurosport2-logo.png", Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_eurosport2/playlist_cbcs.mpd
+
 #EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.kanal1sport.sk/wp-content/uploads/2026/07/KANAL_1_SPORT_lemon-1-992x558.png", KANAL1 SPORT
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -259,17 +277,40 @@ https://dash.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
 #KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
 https://dash.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
 
-#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-id="NovaSport1.cz" tvg-logo="https://cmesk-ott-images-svod.ssl.cdn.cra.cz/e4fe336a-7d86-440b-bd59-f0741a9774cc", NOVA SPORT 1
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://cmesk-ott-images-svod.ssl.cdn.cra.cz/e4fe336a-7d86-440b-bd59-f0741a9774cc", NOVA SPORT 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-id="NovaSport2.cz" tvg-logo="https://cmesk-ott-images-svod.ssl.cdn.cra.cz/d0a2a77e-1816-436a-bce7-820098925ff7", NOVA SPORT 2
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://cmesk-ott-images-svod.ssl.cdn.cra.cz/d0a2a77e-1816-436a-bce7-820098925ff7", NOVA SPORT 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f7/Sport1_hu.png", Sport 1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_sport_1/playlist_cbcs.mpd
+
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/sport-2.png", Sport 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_sport2/playlist_cbcs.mpd
+
+#EXTINF:-1, group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.stvr.sk/media/a501/image/file/112/0896/sport-color-red.webp", STVR
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+https://dash.antik.sk/stream/nvidia_rtvs_sport/playlist_cbcs.mpd
+
+#EXTINF:-1 group-title="🇸🇰 SŁOWACJA" tvg-logo="https://www.stvr.sk/media/a501/image/file/112/0896/sport-color-red.webp", STVR Sport
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}
+https://dash.antik.sk/stream/nvidia_rtvs_sport/playlist_cbcs.mpd
 
 #EXTINF:-1 group-title="🇬🇧 WIELKA BRYTANIA" tvg-logo="https://img-284.media.info/i/bg/1/1539-1690027797.webp", TNT SPORTS 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
