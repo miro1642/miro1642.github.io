@@ -247,12 +247,16 @@ https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$524/index.mpd/Manifest.mpd?start=LIVE
 #KODIPROP:inputstream.adaptive.license_key={"d931d671884145dfb392be0cade5088c":"beee3956b769c39f00fa3ce84a2efaba"}
 https://rr.cdn.vodafone.pt/LIVE/sdash/LIVE$525/index.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_AVC_FULLHD
 
-#EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="Arena Sports 1" tvg-logo="https://i.ibb.co/h2bcqhS/arenasp1sk.png", Arena Sports 1
+#EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="Kanal 1 Sport" tvg-logo="https://i.ibb.co/h2bcqhS/arenasp1sk.png", Kanal 1 Sport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
 https://dash.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash2.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash3.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash4.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+https://dash5.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
 
 #EXTINF:-1 group-title="🇸🇰 Słowacja" tvg-id="Arena Sports 2" tvg-logo="https://i.ibb.co/v4pkr0Z/arenasp2sk.png", Arena Sports 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
