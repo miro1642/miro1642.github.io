@@ -90,8 +90,6 @@ https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/h9urpo
 #KODIPROP:inputstream.adaptive.license_key={"e853333da2c9196ea11374634231bc45":"de2e2dbe818d78dfad07d6cd9a4c63d4"}
 https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/jkcljgqbx8/out/v1/63bfa701559340f3a2a2cb1fccd24807/cenc.mpd
 
-
-
 #EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://static3.go3.tv/file/go3/resources/logos/OM.png", GO3 Sport
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -126,19 +124,14 @@ https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/64_HTTP/__op/
 #EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://www.tvpolsat.info/wp-content/uploads/2021/12/eurosport1-logo.png" ,EUROSPORT 1 RU
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fda6b345a0e358e4bf9b3a8744c95989:dfa30f9e99a79c45093f2d327e20fd27,736b73ff6ae85b03a12899bfd19bd2fc:0f58101f625f0fd57bbc2e81c9268b48,be954725089e59cb81fc7a9d7fa20c2f:b19f20556626efa88763b74362813c47
+#KODIPROP:inputstream.adaptive.license_key={"fda6b345a0e358e4bf9b3a8744c95989":"dfa30f9e99a79c45093f2d327e20fd27","736b73ff6ae85b03a12899bfd19bd2fc":"0f58101f625f0fd57bbc2e81c9268b48","be954725089e59cb81fc7a9d7fa20c2f":"b19f20556626efa88763b74362813c47"}
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/52_HTTP/__op/dash-default/__f/manifest.mpd
 
 #EXTINF:-1 group-title="🇱🇹 LITWA" tvg-logo="https://www.tvpolsat.info/wp-content/uploads/2021/12/eurosport2-logo.png" ,EUROSPORT 2 RU
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0601b071942852588559064bae00e2ee:6619fb83b13c0173a126b42087e7c7a8,8e1e45444c2c59b4a701c0bfabe0836d:87fbe8e79e3682ee40166926e83a36a2,e2774056074a5441841c6bc90a1a6dcd:b233a69e9a13637947fb5da72150d092
+#KODIPROP:inputstream.adaptive.license_key={"0601b071942852588559064bae00e2ee":"6619fb83b13c0173a126b42087e7c7a8","8e1e45444c2c59b4a701c0bfabe0836d":"87fbe8e79e3682ee40166926e83a36a2","e2774056074a5441841c6bc90a1a6dcd":"b233a69e9a13637947fb5da72150d092"}
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/46_HTTP/__op/dash-default/__f/manifest.mpd
-
-
-
-
-
 
 #EXTINF:-1 group-title="🇲🇽 MEKSYK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/ESPN.svg/revision/latest?cb=20201130040927",ESPN 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
